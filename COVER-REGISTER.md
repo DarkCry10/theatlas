@@ -56,6 +56,6 @@ El Atlas ya incorpora las cuatro portadas matrices, las portadas de sub-era y un
 
 
 ## Carátulas incorporadas posteriormente
-- Black Tuesday EP — Era 3 / obra conceptual conectada.
-- Smoke In The Kitchen — proyecto anunciado para el 26 de noviembre de 2026.
+- Black Tuesday EP — Era Z / rama material adulta.
+- Smoke In The Kitchen — álbum de Era Z, estrenado.
 - The Horror Film That Is My Life — portada final incorporada a la biblioteca central.

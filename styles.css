@@ -113,3 +113,16 @@
 
 /* Emblema circular también en la cabecera */
 .site-header .brand__logo{display:block;width:40px;height:40px;flex:0 0 40px;object-fit:cover;object-position:center;border-radius:50%;overflow:hidden;border:1px solid var(--line2)}
+
+
+/* ===== DARKCRY LINKS · ESCUCHA EN SPOTIFY Y REDES OFICIALES ===== */
+.dc-listen{margin:26px auto 6px;padding:18px 14px 6px;border-top:1px solid rgba(190,204,229,.25);text-align:center;color:#eef1f7;font-family:"DM Sans",sans-serif;background:transparent}
+.dc-listen__kicker{margin:0 0 12px;color:#d8bd82;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;}
+.dc-listen__spotify{display:inline-block;padding:9px 20px;border:1px solid #d8bd82;border-radius:999px;background:#d8bd82;color:#111111 !important;font-size:.8rem;font-weight:700;text-decoration:none !important;text-transform:uppercase;letter-spacing:.12em;transition:opacity .18s ease,transform .18s ease}
+.dc-listen__spotify:hover{opacity:.85;transform:translateY(-1px)}
+.dc-listen__socials{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:14px 0 0;padding:0;list-style:none}
+.dc-listen__socials li{margin:0;padding:0;list-style:none}
+.dc-listen__socials a{color:#a5afc0 !important;font-size:.74rem;text-decoration:none !important}
+.dc-listen__socials a:hover{color:#d8bd82 !important;text-decoration:underline !important}
+.dc-listen__hub{margin:12px 0 0;font-size:.7rem}
+.dc-listen__hub a{color:#d8bd82 !important;text-decoration:none !important}
